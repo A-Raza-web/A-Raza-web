@@ -1,7 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm  Ahmad <br><br>🚀 MERN Stack Developer | Laravel Developer | Logo Designer<br><br>I specialize in building modern, responsive, and user-friendly web applications using the MERN Stack (MongoDB, Express.js, React.js, Node.js) and Laravel. I have experience creating full-stack solutions, designing professional logos, and deploying projects to production environments.<br><br>💻 Skills:<br>- MERN Stack Development<br>- Laravel Development<br>- REST APIs<br>- MongoDB & MySQL<br>- Responsive Web Design<br>- Project Deployment<br>- Logo Design<br>- Git & GitHub<br><br>🎯 Passionate about turning ideas into scalable, high-performance digital solutions.
-
-
+👋 Hi, I'm  Ahmad <br><br>🚀 MERN Stack Developer | Laravel Developer | Logo Designer<br><br>I specialize in building modern, responsive, and user-friendly web applications using the MERN Stack (MongoDB, Express.js, React.js, Node.js) and Laravel. I have experience creating full-stack solutions, designing professional logos, and deploying projects to production environments.<br><br>💻 Skills:<br>- MERN Stack Development<br>- Laravel Development<br>- REST APIs<br>- MongoDB & MySQL<br>- Responsive Web Design<br>- Project Deployment<br>- Logo Design<br>- Git & GitHub<br><br>🎯 Always learning, building, and improving.
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmad-raza-fullstack-developer) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ar7386039@gmail.com) 
 
